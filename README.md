@@ -1,6 +1,6 @@
 <div align="center">
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&height=280&color=0:6A11CB,50:7F00FF,100:2575FC&text=Anjali%20Verma&fontColor=ffffff&fontSize=60&fontAlignY=38&desc=AI%20Engineer%20%7C%20Software%20Developer%20%7C%20Machine%20Learning%20Enthusiast&descAlignY=58"/>
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&height=280&color=0:6A11CB,50:7F00FF,100:2575FC&text=ARMAAN%20GUPTA&fontColor=ffffff&fontSize=60&fontAlignY=38&descAlignY=58"/>
 
 <img src="https://readme-typing-svg.herokuapp.com?font=Poppins&weight=600&size=26&duration=3000&pause=1000&color=00C2FF&center=true&vCenter=true&width=750&lines=DS+-+AI+ENGINEER;Frontend+Engineer+%26+UI+Craftsman;Freelance+3D+Artists+&+UI+Designer;Building+Production-Grade+Apps;Always+Learning+Something+New"/>
 
