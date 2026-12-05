@@ -87,7 +87,19 @@ I'm a developer with a growing focus on Data Analytics, Artificial Intelligence,
 - **Password Generator** — secure password generator  
   - [Repo](https://github.com/Armaanv0843dev/Password-Generator-) • [Live](https://password-generators-site.streamlit.app/)
 
+---
 
+# 🐍 Contribution Snake
+
+<div align="center">
+
+<img src="https://raw.githubusercontent.com/Platane/snk/output/github-contribution-grid-snake-dark.svg"/>
+
+</div>
+
+> **Note:** To make the snake animation work on your profile, you'll need to configure a GitHub Action in your profile repository. Without it, this image won't update automatically.
+
+---
 
 ## 📊 GitHub Analytics
 
