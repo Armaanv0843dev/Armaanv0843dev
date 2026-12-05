@@ -125,18 +125,27 @@ I'm a developer with a growing focus on Data Analytics, Artificial Intelligence,
 </div>
 
 
+
 ## 📊 GitHub Analytics
 
-<p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=Armaanv0843dev&theme=tokyo-night&hide_border=true" width="95%" />
-</p>
+<div align="center">
 
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Armaanv0843dev&layout=compact&theme=tokyonight&hide_border=true" height="160" />
-</p>
+<!-- GitHub Stats -->
+<img width="49%" src="https://github-readme-stats.vercel.app/api?username=Armaanv0843dev&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github" />
 
+<!-- Top Languages -->
+<img width="41%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Armaanv0843dev&layout=compact&theme=tokyonight&hide_border=true&langs_count=8" />
 
-<p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:1f6feb,100:58a6ff&height=110&section=footer" />
-</p>
+<br/><br/>
+
+<!-- Contribution Activity Graph -->
+<img width="95%" src="https://github-readme-activity-graph.vercel.app/graph?username=Armaanv0843dev&theme=tokyo-night&hide_border=true&area=true" />
+
+</div>
+
+<br/>
+
+<!-- Footer -->
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:1f6feb,100:58a6ff&height=120&section=footer" />
+
 
