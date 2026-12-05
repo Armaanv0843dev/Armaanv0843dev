@@ -45,35 +45,61 @@ I'm a developer with a growing focus on Data Analytics, Artificial Intelligence,
 <br/>
 
 
+
 ## 🚀 Tech Stack
 
 <div align="center">
 
-**Frontend**
+**Programming Languages**
 <br/>
-<img src="https://skillicons.dev/icons?i=html,css,js,ts,react,tailwind,vite,figma"/>
+<img src="https://skillicons.dev/icons?i=python,js,ts,html,css"/>
+
+<br/><br/>
+
+**Frontend Development**
+<br/>
+<img src="https://skillicons.dev/icons?i=react,vite,tailwind,figma"/>
+
+<br/><br/>
 
 **Backend & Database**
 <br/>
-<img src="https://skillicons.dev/icons?i=supabase,firebase,mongodb"/>
+<img src="https://skillicons.dev/icons?i=nodejs,express,flask,supabase,mongodb,mysql,postgresql,firebase"/>
 
-**Data Analytics**
+<br/><br/>
+
+**Data Analytics & Visualization**
 <br/>
-<img src="https://skillicons.dev/icons?i=python,mysql" />
+<img src="https://skillicons.dev/icons?i=python"/>
 <img src="https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white"/>
 <img src="https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white"/>
 <img src="https://img.shields.io/badge/Matplotlib-11557C?style=for-the-badge"/>
+<img src="https://img.shields.io/badge/Seaborn-4C72B0?style=for-the-badge"/>
+<img src="https://img.shields.io/badge/Scikit--Learn-F7931E?style=for-the-badge&logo=scikitlearn&logoColor=white"/>
 <img src="https://img.shields.io/badge/Power_BI-F2C811?style=for-the-badge&logo=powerbi&logoColor=black"/>
+<img src="https://img.shields.io/badge/Tableau-E97627?style=for-the-badge&logo=tableau&logoColor=white"/>
 <img src="https://img.shields.io/badge/Excel-217346?style=for-the-badge&logo=microsoft-excel&logoColor=white"/>
+<img src="https://img.shields.io/badge/Streamlit-FF4B4B?style=for-the-badge&logo=streamlit&logoColor=white"/>
+
+<br/><br/>
+
+**Data Engineering & Cloud**
 <br/>
+<img src="https://skillicons.dev/icons?i=azure,aws,gcp,postgresql"/>
+<img src="https://img.shields.io/badge/Apache_Spark-E25A1C?style=for-the-badge&logo=apachespark&logoColor=white"/>
+<img src="https://img.shields.io/badge/ETL%2FELT-Data_Pipelines-blue?style=for-the-badge"/>
+<img src="https://img.shields.io/badge/Data_Warehousing-4479A1?style=for-the-badge"/>
+
+<br/><br/>
 
 **Tools & Platforms**
 <br/>
-<img src="https://skillicons.dev/icons?i=github,vscode,vercel,npm"/>
+<img src="https://skillicons.dev/icons?i=git,github,vscode,postman,npm,vercel,blender,unreal"/>
 
 </div>
 
 <br/>
+
 
 
 ## Featured Projects
