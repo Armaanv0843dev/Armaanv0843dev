@@ -115,17 +115,15 @@ I'm a developer with a growing focus on Data Analytics, Artificial Intelligence,
 
 ---
 
-# 🐍 Contribution Snake
+
+# 🐍 GitHub Contribution Snake
 
 <div align="center">
 
-<img src="https://raw.githubusercontent.com/Platane/snk/output/github-contribution-grid-snake-dark.svg"/>
+<img src="https://raw.githubusercontent.com/Armaanv0843dev/Armaanv0843dev/output/github-contribution-grid-snake-dark.svg" alt="GitHub Contribution Snake"/>
 
 </div>
 
-> **Note:** To make the snake animation work on your profile, you'll need to configure a GitHub Action in your profile repository. Without it, this image won't update automatically.
-
----
 
 ## 📊 GitHub Analytics
 
